@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f6f8">
+    <title>Daylight — your day, in focus</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Daylight home">
+          <span class="brand-mark" aria-hidden="true">d</span>
+          <span>daylight</span>
+        </a>
+        <div class="topbar-date">Tuesday, October 24</div>
+        <button class="avatar" type="button" aria-label="Profile">J</button>
+      </header>
+
+      <section class="welcome" aria-labelledby="welcome-title">
+        <p class="eyebrow">YOUR TUESDAY</p>
+        <h1 id="welcome-title">Make room for <span>good work.</span></h1>
+        <p class="welcome-copy">A little focus goes a long way. Here’s what’s on your plate today.</p>
+      </section>
+
+      <section class="overview" aria-label="Daily progress">
+        <div class="progress-card">
+          <div class="progress-heading">
+            <div>
+              <p class="card-label">DAILY PROGRESS</p>
+              <p class="progress-count"><strong>2</strong> of 5 tasks complete</p>
+            </div>
+            <span class="progress-icon" aria-hidden="true">✦</span>
+          </div>
+          <div class="progress-track" role="img" aria-label="40 percent complete">
+            <span></span>
+          </div>
+          <p class="progress-note">You’re building a nice rhythm. Keep it up!</p>
+        </div>
+        <aside class="quote-card">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <blockquote>Great things are done by a series of small things brought together.</blockquote>
+          <p>VINCENT VAN GOGH</p>
+        </aside>
+      </section>
+
+      <section class="tasks" aria-labelledby="tasks-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE PLAN</p>
+            <h2 id="tasks-title">Today’s tasks <span class="task-total">5</span></h2>
+          </div>
+          <button class="filter-button" type="button">All tasks <span aria-hidden="true">⌄</span></button>
+        </div>
+
+        <div class="task-list">
+          <label class="task-row is-done">
+            <input type="checkbox" checked>
+            <span class="checkmark" aria-hidden="true"></span>
+            <span class="task-copy">
+              <span class="task-name">Review the project brief</span>
+              <span class="task-meta"><span class="tag tag-work">WORK</span> 9:00 AM</span>
+            </span>
+            <span class="task-priority priority-high" aria-label="High priority">●</span>
+          </label>
+
+          <label class="task-row is-done">
+            <input type="checkbox" checked>
+            <span class="checkmark" aria-hidden="true"></span>
+            <span class="task-copy">
+              <span class="task-name">Send notes to the team</span>
+              <span class="task-meta"><span class="tag tag-work">WORK</span> 10:30 AM</span>
+            </span>
+            <span class="task-priority priority-medium" aria-label="Medium priority">●</span>
+          </label>
+
+          <label class="task-row">
+            <input type="checkbox">
+            <span class="checkmark" aria-hidden="true"></span>
+            <span class="task-copy">
+              <span class="task-name">Take a proper lunch break</span>
+              <span class="task-meta"><span class="tag tag-personal">PERSONAL</span> 12:30 PM</span>
+            </span>
+            <span class="task-priority priority-low" aria-label="Low priority">●</span>
+          </label>
+
+          <label class="task-row">
+            <input type="checkbox">
+            <span class="checkmark" aria-hidden="true"></span>
+            <span class="task-copy">
+              <span class="task-name">Prepare ideas for the kickoff</span>
+              <span class="task-meta"><span class="tag tag-work">WORK</span> 2:00 PM</span>
+            </span>
+            <span class="task-priority priority-high" aria-label="High priority">●</span>
+          </label>
+
+          <label class="task-row">
+            <input type="checkbox">
+            <span class="checkmark" aria-hidden="true"></span>
+            <span class="task-copy">
+              <span class="task-name">Pick up something for dinner</span>
+              <span class="task-meta"><span class="tag tag-personal">PERSONAL</span> Anytime</span>
+            </span>
+            <span class="task-priority priority-low" aria-label="Low priority">●</span>
+          </label>
+        </div>
+
+        <button class="add-task" type="button"><span aria-hidden="true">+</span> Add a task</button>
+      </section>
+
+      <footer class="footer">
+        <span>One thing at a time.</span>
+        <span>Made for a brighter day <span class="sun" aria-hidden="true">✳</span></span>
+      </footer>
+    </main>
+  </body>
+</html>
