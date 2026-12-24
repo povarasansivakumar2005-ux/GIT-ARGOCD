@@ -1,0 +1,24 @@
+
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: my-app-development
+  namespace: argocd
+spec:
+  project: default
+
+  source:
+    repoURL: https://github.com/povarasansivakumar2005-ux/GIT-ARGOCD.git
+    targetRevision: dev
+    path: kubernetes
+
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: development
+
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true
